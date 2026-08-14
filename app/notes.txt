@@ -1,0 +1,5 @@
+the notifications to be clickable popup to see the full notifcation 
+the staff details screen to have chat with this staff idea 
+
+the creating package page php is not working
+the creating notifications page is not working 
